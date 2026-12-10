@@ -1,0 +1,17 @@
+{
+    "module1_food": {
+        "nourishmentScore": 0.0,
+        "waterIntakeMl": 0,
+        "energyCrashAlert": "Energy levels stable. No high-sugar crash predicted.",
+        "mealRecords": []
+    },
+    "module2_sleep": {
+        "score": 0.0
+    },
+    "module3_movement": {
+        "score": 0.0
+    },
+    "module4_social": {
+        "score": 0.0
+    }
+}
