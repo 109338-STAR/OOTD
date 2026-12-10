@@ -256,7 +256,7 @@ class FoodModule(WellnessModule):
             print(f"  [{idx}] {m['name']} - {m['category']} (Logged at {m['time']})")
 
 
-# 支持独立运行 Module 1 进行测试
+# Example usage of the FoodModule
 if __name__ == "__main__":
     dm = DataManager()
     food_mod = FoodModule(dm)
