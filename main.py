@@ -42,7 +42,6 @@ class YouthVitalDashboard:
             print("[Info] This module is not yet linked.")
 
     def displayDashboard(self) -> None:
-        """打印主仪表盘界面"""
         total = self.calculateVitalityScore()
         print("\n" + "=" * 54)
         print(f"   YOUTH VITAL DASHBOARD - Welcome, {self.__userName}!")
